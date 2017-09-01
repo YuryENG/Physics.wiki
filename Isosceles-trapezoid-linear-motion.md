@@ -3,7 +3,7 @@
 The problem: Find the time that it takes to travel the distance d , when acceleration a and maximum possible speed v are known.
 
 
-Known
+![Isosceles Trapezoid Motion](https://github.com/YuryENG/Physics/blob/master/Untitled.png)
 
 d - distance to travel
 
