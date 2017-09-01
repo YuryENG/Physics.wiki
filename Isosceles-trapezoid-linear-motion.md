@@ -41,7 +41,7 @@ Since acceleration = deceleration , the time Tacc=Tdcc
 		
 		Return total time: 2∙d_fs+t_v
 		
-		The distance is too short for traveling at constant velosity
+		When the distance is too short for traveling at constant velosity
 		If  ( d <= 2∙d_fs)
 		
 		
