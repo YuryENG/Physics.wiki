@@ -29,10 +29,12 @@ Since acceleration = deceleration , the time Tacc=Tdcc
 	
 	2. Distance traveled during full acceleration and deceleration
 	d_fs=(a∙(Tfs)^2)/2
-	Since acceleration and deceleration are the same, total distance is double, and total time is double
+	Since acceleration and deceleration are the same, total distance is double, 
+        and total time is double
 	
 	3. Check the required distance to travel 
-		Distance to travel is greater than distance that takes to accelerate and decelerate
+		Distance to travel is greater than distance that 
+                takes to accelerate and decelerate
 		If  ( d > 2∙d_fs) 
 		
 		t_v=(d−2∙d_fs)/v
@@ -47,6 +49,7 @@ Since acceleration = deceleration , the time Tacc=Tdcc
 		Return total time: 2∙√(d/a)
 		
 		
-		Note: if acceleration and deceleration are different then this cannot be used
+		Note: if acceleration and deceleration are different 
+                then this cannot be used
 
 
