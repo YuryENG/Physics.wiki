@@ -6,12 +6,19 @@ The problem: Find the time that it takes to travel the distance d , when acceler
 Known
 
 d - distance to travel
+
 d_fs−distance to full speed
+
 t_v  −time traveled at full speed
+
 a - acceleration / deceleration 
+
 v - maximum velocity 
+
 Tacc - time to achieve maximum velocity
+
 Tdcc - time to stop completely
+
 Tfs  - time to full speed = Tacc = Tdcc
 
 
